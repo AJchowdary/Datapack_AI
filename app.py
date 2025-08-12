@@ -28,6 +28,7 @@ app.add_middleware(
 )
 
 REQUIRE_APPROVAL = (os.getenv("REQUIRE_APPROVAL","true").lower() == "true")
+
 MAX_ROWS = int(os.getenv("MAX_ROWS","200"))
 
 # in-memory pending map: token -> sql
@@ -195,3 +196,10 @@ def approve(body: ApproveBody):
         "preview": data["preview"],
         "artifacts": artifacts
     }
+
+import os
+
+if __name__ == "__main__":
+
+    import uvicorn
+    uvicorn.run("app:app", host="0.0.0.0", port=int(os.environ.get("PORT", 10000)))
