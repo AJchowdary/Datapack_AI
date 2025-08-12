@@ -1,0 +1,7 @@
+body{font-family:Segoe UI,Arial,sans-serif;background:#0b1020;color:#e9eefc}
+.wrap{max-width:900px;margin:32px auto}
+.card{background:#141a33;padding:16px;border-radius:12px;margin:16px 0;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+h1{margin-bottom:8px}
+input,textarea,select,button{margin:6px 0;padding:8px;border-radius:8px;border:1px solid #3a4570;background:#0f1530;color:#e9eefc}
+button{cursor:pointer}
+pre{white-space:pre-wrap;background:#0f1530;padding:8px;border-radius:8px;overflow:auto}

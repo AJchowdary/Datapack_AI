@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Data Copilot</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Data Copilot</h1>
+    <div class="card">
+      <h3>1) Ingest a file</h3>
+      <input id="filename" placeholder="sales.csv"/>
+      <input id="file" type="file"/>
+      <input id="sheet" placeholder="(optional) Excel sheet name"/>
+      <button onclick="ingest()">Ingest</button>
+      <pre id="ingest_out"></pre>
+    </div>
+
+    <div class="card">
+      <h3>2) Ask</h3>
+      <textarea id="q" rows="4" placeholder="e.g., Using the DuckDB table student, show avg gpa by grade_level"></textarea>
+      <select id="fmt">
+        <option value="table">table</option>
+        <option value="excel">excel</option>
+        <option value="csv">csv</option>
+        <option value="chart">chart</option>
+        <option value="ppt">ppt</option>
+      </select>
+      <label><input type="checkbox" id="approve_now"/> approve now</label>
+      <button onclick="ask()">Ask</button>
+      <pre id="ask_out"></pre>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
